@@ -94,4 +94,11 @@ export const dryfitTermicaProducts = [
   { id: 5, image: "/images/products/dryfittermica/IMG-20260219-WA0193.png" },
 ];
 
-
+export const regatasNBA = [
+  { id: 1, image: "/images/products/regatasnba/IMG-20260219-WA0001.jpeg" },
+  { id: 2, image: "/images/products/regatasnba/IMG-20260219-WA0002.jpeg" },
+  { id: 3, image: "/images/products/regatasnba/IMG-20260219-WA0003.jpeg" },
+  { id: 4, image: "/images/products/regatasnba/IMG-20260219-WA0004.jpeg" },
+  { id: 5, image: "/images/products/regatasnba/IMG-20260219-WA0005.jpeg" },
+  { id: 6, image: "/images/products/regatasnba/IMG-20260219-WA0006.jpeg" },
+];
