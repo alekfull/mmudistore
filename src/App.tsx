@@ -16,6 +16,7 @@ import {
   shortsPremiumProducts,
   shortsTactelProducts,
   dryfitTermicaProducts,
+  regatasNBA,
 } from "./data";
 import { useTheme } from "./hooks/useTheme";
 
@@ -117,6 +118,18 @@ function App() {
           price="30,00"
           kitPrice="100,00"
           kitItems={4}
+        />
+
+        {/* Regatas NBA Section */}
+        <ProductSlider
+          id="regatas-nba"
+          title="Regatas Dryfit NBA"
+          subtitle="Qualidade excepcional com tecnologia de ponta para máximo desempenho."
+          badge="Linha Premium"
+          products={regatasNBA}
+          price="45,00"
+          kitPrice="100,00"
+          kitItems={3}
         />
 
         <ProductSlider
