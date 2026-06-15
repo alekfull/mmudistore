@@ -17,6 +17,8 @@ import {
   shortsTactelProducts,
   dryfitTermicaProducts,
   regatasNBA,
+  cortaVento,
+  dryfitInverno,
 } from "./data";
 import { useTheme } from "./hooks/useTheme";
 
@@ -143,15 +145,46 @@ function App() {
           kitItems={3}
         />
 
+        {/* Corta Vento Section */}
+        <ProductSlider
+          id="cortavento"
+          title="Corta Vento"
+          subtitle="Conforto térmico absoluto e tecnologia para regulação de temperatura."
+          badge="Linha Térmica"
+          products={cortaVento}
+          price="80,00"
+        />
+
+        {/* Dry Fit Inverno Section */}
+        <ProductSlider
+          id="dryfit-inverno"
+          title="Dry Fit Inverno"
+          subtitle="Conforto térmico absoluto e tecnologia para regulação de temperatura."
+          badge="Linha Térmica"
+          products={dryfitInverno}
+          price="150,00"
+        />
+
         {/* Shorts Sections */}
         <ProductSlider
           id="shorts"
-          title="Bermudas & Shorts"
+          title="Bermudas Dryfit"
           subtitle="Bermudas Dry-Fit com tecido respirável e ajuste perfeito."
           badge="Destaque"
           products={shortsProducts}
           price="45,00"
           kitPrice="100,00"
+          kitItems={3}
+        />
+
+        <ProductSlider
+          id="shorts-tactel"
+          title="Shorts Tactel"
+          subtitle="Tecido leve e secagem ultra-rápida, perfeito para qualquer modalidade."
+          badge="Frescão"
+          products={shortsTactelProducts}
+          price="45,00"
+          kitPrice="120,00"
           kitItems={3}
         />
 
@@ -167,16 +200,6 @@ function App() {
         />
 
         <ProductSlider
-          id="shorts-importado"
-          title="Shorts Importado"
-          subtitle="Qualidade internacional com design exclusivo e durabilidade."
-          badge="Importado"
-          products={shortsImportadoProducts}
-          price="80,00"
-          kitPrice=""
-        />
-
-        <ProductSlider
           id="shorts-premium"
           title="Shorts Premium"
           subtitle="O ápice do conforto e estilo para suas atividades físicas."
@@ -188,17 +211,14 @@ function App() {
         />
 
         <ProductSlider
-          id="shorts-tactel"
-          title="Shorts Tactel"
-          subtitle="Tecido leve e secagem ultra-rápida, perfeito para qualquer modalidade."
-          badge="Frescão"
-          products={shortsTactelProducts}
-          price="45,00"
-          kitPrice="120,00"
-          kitItems={3}
+          id="shorts-importado"
+          title="Shorts Importado"
+          subtitle="Qualidade internacional com design exclusivo e durabilidade."
+          badge="Importado"
+          products={shortsImportadoProducts}
+          price="80,00"
+          kitPrice=""
         />
-
-
 
         {/* Benefits Strip (Implicit in Technology de Ponta screenshot) */}
       </main>

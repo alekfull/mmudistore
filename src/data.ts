@@ -76,6 +76,10 @@ export const shortsPremiumProducts = [
   { id: 8, image: "/images/products/shortspremium/IMG-20260219-WA0067.jpeg" },
   { id: 9, image: "/images/products/shortspremium/IMG-20260219-WA0068.jpeg" },
   { id: 10, image: "/images/products/shortspremium/IMG-20260219-WA0069.jpeg" },
+  { id: 11, image: "/images/products/shortspremium/IMG-20260219-WA0070.jpeg" },
+  { id: 12, image: "/images/products/shortspremium/IMG-20260219-WA0071.jpeg" },
+  { id: 13, image: "/images/products/shortspremium/IMG-20260219-WA0072.jpeg" },
+  { id: 14, image: "/images/products/shortspremium/IMG-20260219-WA0073.jpeg" },
 ];
 
 export const shortsTactelProducts = [
@@ -101,4 +105,18 @@ export const regatasNBA = [
   { id: 4, image: "/images/products/regatasnba/IMG-20260219-WA0004.jpeg" },
   { id: 5, image: "/images/products/regatasnba/IMG-20260219-WA0005.jpeg" },
   { id: 6, image: "/images/products/regatasnba/IMG-20260219-WA0006.jpeg" },
+];
+
+export const cortaVento = [
+  { id: 1, image: "/images/products/cortavento/IMG-20260219-WA0001.jpeg" },
+  { id: 2, image: "/images/products/cortavento/IMG-20260219-WA0002.jpeg" },
+  { id: 3, image: "/images/products/cortavento/IMG-20260219-WA0003.jpeg" },
+  { id: 4, image: "/images/products/cortavento/IMG-20260219-WA0004.jpeg" },
+];
+
+export const dryfitInverno = [
+  { id: 1, image: "/images/products/dryfitinverno/IMG-20260219-WA0001.jpeg" },
+  { id: 2, image: "/images/products/dryfitinverno/IMG-20260219-WA0002.jpeg" },
+  { id: 3, image: "/images/products/dryfitinverno/IMG-20260219-WA0003.jpeg" },
+  { id: 4, image: "/images/products/dryfitinverno/IMG-20260219-WA0004.jpeg" },
 ];
